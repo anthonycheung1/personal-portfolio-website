@@ -4,11 +4,11 @@ A responsive personal portfolio website built to showcase my frontend developmen
 
 ## Live Demo
 
-[View the live website](https://anthonycheung1.github.io/personal-portfolio-website)
+[View the live website](https://anthonycheung1.github.io/portfolio-website)
 
 ## Repository
 
-[View the source code](https://github.com/anthonycheung1/personal-portfolio-website)
+[View the source code](https://github.com/anthonycheung1/portfolio-website)
 
 ---
 
@@ -129,7 +129,7 @@ Used for:
 ## Project Structure
 
 ```text
-personal-portfolio-website/
+portfolio-website/
 │
 ├── index.html
 ├── style.css
